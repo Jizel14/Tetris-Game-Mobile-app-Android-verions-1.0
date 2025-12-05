@@ -57,7 +57,7 @@ Simple, intuitive gesture-based controls:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Jizel-ziadi/Tetris-Android-Game.git
+   git clone https://github.com/Jizel14/Tetris-Game-Mobile-app-Android-verions-1.0.git
    cd Tetris-Android-Game
    ```
 
@@ -183,8 +183,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ## 👤 Author
 
 **Jizel Ziadi**
-- GitHub: [@Jizel-ziadi](https://github.com/Jizel-ziadi)
-- Email: ziadijizel26@gmail.com
+- GitHub: [@Jizel14](https://github.com/Jizel14)
+- Email: jizel.ziadi@esprit.tn
 
 ## 🙏 Acknowledgments
 
@@ -193,7 +193,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 📞 Support
 
-If you have any questions or issues, please open an issue on GitHub or contact me at ziadijizel26@gmail.com
+If you have any questions or issues, please open an issue on GitHub or contact me at jizel.ziadi@esprit.tn
 
 ---
 
